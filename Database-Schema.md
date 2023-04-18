@@ -1,1 +1,2 @@
-<img width="1188" alt="Screenshot 2023-04-18 at 3 32 07 PM" src="https://user-images.githubusercontent.com/100185260/232919371-d4084e29-bac2-47cc-a9c9-820ae41454fc.png">
+
+<img width="1188" alt="Updated DB Schema" src="https://user-images.githubusercontent.com/100185260/232920524-faf12c79-b105-48c1-819b-9ac954b0c75f.png">
