@@ -51,7 +51,7 @@
 
 ## Spacecraft Details Page
 
-
+<img width="1502" alt="Details Card" src="https://user-images.githubusercontent.com/100185260/232913210-627529e0-29f2-484e-8f40-93c615fdb18a.png">
 
 ---
 
@@ -65,6 +65,7 @@
 
 ## Spaceport Details Page
 
+<img width="1502" alt="Details Card" src="https://user-images.githubusercontent.com/100185260/232913210-627529e0-29f2-484e-8f40-93c615fdb18a.png">
 
 
 ---
@@ -78,6 +79,8 @@
 ---
 
 ## Planet Details Page
+
+<img width="1502" alt="Details Card" src="https://user-images.githubusercontent.com/100185260/232913210-627529e0-29f2-484e-8f40-93c615fdb18a.png">
 
 
 ---
