@@ -30,6 +30,7 @@
 
 ## Profile View
 
+<img width="1506" alt="Profile Page" src="https://user-images.githubusercontent.com/100185260/232910152-2df656bd-ca23-43c9-87e4-f090af084182.png">
 
 
 ---
