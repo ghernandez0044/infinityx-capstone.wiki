@@ -1,12 +1,13 @@
 ## Log In Page
-<img width="997" alt="Screenshot 2023-04-18 at 9 50 10 AM" src="https://user-images.githubusercontent.com/100185260/232848717-e13ad388-33bb-454a-bafb-915b3087746c.png">
+
+<img width="997" alt="Log In:Sign Up page" src="https://user-images.githubusercontent.com/100185260/232904067-2e6d19d5-de58-4866-b829-536a95acae79.png">
 
 
 ---
 
 ## Sign Up Page
 
-<img width="997" alt="Screenshot 2023-04-18 at 9 50 10 AM" src="https://user-images.githubusercontent.com/100185260/232848835-3f73b220-cdbe-4f76-b553-a82805317b46.png">
+<img width="997" alt="Log In:Sign Up page" src="https://user-images.githubusercontent.com/100185260/232904128-428f8cf6-f4ed-4f48-b2de-74a8fc47fbac.png">
 
 
 ---
