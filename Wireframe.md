@@ -21,8 +21,8 @@
 ---
 
 ## Home Page
-<img width="997" alt="Screenshot 2023-04-18 at 9 48 52 AM" src="https://user-images.githubusercontent.com/100185260/232848914-5155c809-e6ee-4b98-91e4-3ac5cb9fdc77.png">
 
+<img width="1506" alt="Landing Page Footer" src="https://user-images.githubusercontent.com/100185260/232906195-7d1fd600-824e-4bb9-9519-c5d1d2f15cf1.png">
 
 
 ---
