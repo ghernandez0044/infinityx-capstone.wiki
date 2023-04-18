@@ -14,7 +14,8 @@
 
 ## Landing Page
 
-<img width="997" alt="Screenshot 2023-04-18 at 9 46 15 AM" src="https://user-images.githubusercontent.com/100185260/232848887-a077d838-5e9d-4e3f-949a-e1aa9634eba6.png">
+<img width="1506" alt="Landing Page Footer" src="https://user-images.githubusercontent.com/100185260/232906195-7d1fd600-824e-4bb9-9519-c5d1d2f15cf1.png">
+
 
 
 ---
