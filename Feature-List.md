@@ -2,7 +2,7 @@
 
 ---
 
-InfinityX, a SpaceX and Southwest Airlines/jetBlue Airlines clone, is a website for users to book spacecraft flights for inter and multi - planetary travel where this will also serve as a social hub for members who participate or are interested in such travels
+Inspiration is drawn from the functionality and overall look of websites such as SpaceX, Social Media Sites (Posts, Comments, Profiles), and airline systems (Flights/Bookings, FrequentFlyer, TravelClasses).
 
 ## 1. New Account Creation, Log In, Log Out, Demo Log In
 
@@ -51,23 +51,21 @@ InfinityX, a SpaceX and Southwest Airlines/jetBlue Airlines clone, is a website 
 
 ## 7. Wallet
 
-- Logged in users will be able to create a wallet
+- Logged in users will have a wallet created for them upon account creation
 - Logged in users will be able to add money to their wallet (edit)
 - Logged in users will be able to use money from their wallet to make purchases (edit)
-- Logged in users will be able to delete their wallets
 
-## 8. Transactions
-
-- Logged in users will be able to create a transaction
-- Logged in users will be able to view their transactions
-- Logged in users will be able to delete their transactions
-
-## 9. Flights/Bookings
+## 8. Flights/Bookings
 
 - Users can see flights/bookings
 - Logged in users can create a flight/booking
 - Logged in users can edit their own flight/booking
 - Logged in users can delete their own flight/booking
+
+## 9. Transactions
+
+- Logged in users will be able to create a transaction
+- Logged in users will be able to view their transactions
 
 ## 10. TravelClasses
 
