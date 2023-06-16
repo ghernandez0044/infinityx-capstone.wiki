@@ -3,20 +3,47 @@ store = {
         user
     },
     spacecrafts: {
-        all: {},
-        single: {}
+        allSpacecraft: {},
+        singleSpacecraft: {}
     },
     spaceports: {
-        all: {},
-        single: {}
+        allSpaceports: {},
+        singleSpaceport: {}
     },
     planets: {
-        all: {},
-        single: {}
-    }.
+        allPlanets: {},
+        singlePlanet: {}
+    },
     planet_comments: {
-        all: {},
-        single: {},
-        user: {}
+        allPlanetComments: {},
+        singlePlanetComment: {}
+    },
+    profiles: {
+       allProfiles: {},
+       singleProfile: {}
+    },
+    wallets: {
+       allWallets: {},
+       singleWallet: {}
+    },
+    api: {
+       apod: {}
+    },
+    travelClasses: {
+       allTravelClasses: {},
+       singleTravelClass: {}
+    },
+    flights: {
+      allFlights: {},
+      singleFlight: {},
+      searchedFlights: {}
+    },
+    bookings: {
+      allBookings: {},
+      singleBooking: {},
+      userBookings: {}
+    },
+    flightBookings: {
+      currentFlightBooking: {}
     }
 }
