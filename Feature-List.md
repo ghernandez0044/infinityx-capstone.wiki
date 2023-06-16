@@ -58,9 +58,8 @@ Inspiration is drawn from the functionality and overall look of websites such as
 ## 8. Flights/Bookings
 
 - Users can see flights/bookings
-- Logged in users can create a flight/booking
-- Logged in users can edit their own flight/booking
-- Logged in users can delete their own flight/booking
+- Admin users can create a flight
+- Logged in users can create a booking
 
 ## 9. Transactions
 
