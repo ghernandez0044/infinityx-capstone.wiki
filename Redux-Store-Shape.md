@@ -45,5 +45,10 @@ store = {
     },
     flightBookings: {
       currentFlightBooking: {}
+    },
+    transactions: {
+      allTransactions: {},
+      singleTransaction: {},
+      userTransactions: {}
     }
 }
